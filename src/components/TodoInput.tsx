@@ -1,4 +1,3 @@
-import React from 'react'
 import { useState } from 'react';
 import { useTodoStore } from '../store/todo.store';
 import { Input } from "@/components/ui/input"

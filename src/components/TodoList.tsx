@@ -1,6 +1,5 @@
 import { useTodoStore } from "../store/todo.store";
 import TodoItem from "./TodoItem";
-import React from 'react'
 
 const TodoList = () => {
     const todos = useTodoStore((state)=> state.todos);
